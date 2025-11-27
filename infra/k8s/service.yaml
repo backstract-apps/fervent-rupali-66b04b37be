@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: fervent-rupali-66b04b37be-srv
+spec:
+  selector:
+    app: fervent-rupali-66b04b37be
+  ports:
+    - protocol: TCP
+      port: 80
+      targetPort: 7070
+  type: ClusterIP
